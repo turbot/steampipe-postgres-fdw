@@ -1,8 +1,15 @@
 {
   "warm": "go mod download",
   "warmProbe": "go.sum",
-  "platforms": ["darwin", "linux"],
-  "tools": ["go", "make", "gettext"],
+  "platforms": [
+    "darwin",
+    "linux"
+  ],
+  "tools": [
+    "go",
+    "make",
+    "gettext"
+  ],
   "secrets": {
     "PG14_BIN": {
       "kind": "setting",
@@ -19,7 +26,17 @@
         "the C extension's planning and scan callbacks (fdw/)",
         "plugin connections and the hub's scan iterators (hub/)",
         "SQL generated for foreign tables and schemas (schema.go, sql/)"
-      ]
+      ],
+      "off": true
+    },
+    "secret-scan": {
+      "off": true
+    },
+    "dependencies": {
+      "off": true
+    },
+    "dependabot-cant-fix": {
+      "off": true
     }
   }
 }

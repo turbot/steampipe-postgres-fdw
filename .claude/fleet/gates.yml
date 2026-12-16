@@ -12,7 +12,7 @@ needs:
   # Not listed on purpose: gettext. The Makefile only looks for its include folder (GETTEXT_INCLUDE) to
   # find libintl.h, which postgres.h reads only when Postgres was built with NLS. Homebrew's
   # postgresql@14 has ENABLE_NLS off, and on Linux libintl.h comes with glibc, so the build check needs
-  # no gettext. Without it the Makefile prints a harmless dirname usage error and passes -I/include.
+  # no gettext. Without it the Makefile prints harmless shell and dirname usage errors and passes -I/include.
   # make is a system tool with no version to pin, so it stays on the machine and in fleet.json's tools.
   #
   # The FDW builds against PostgreSQL 14, the version steampipe embeds. PG14_BIN is the folder

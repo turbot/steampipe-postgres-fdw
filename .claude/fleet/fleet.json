@@ -7,8 +7,7 @@
   ],
   "tools": [
     "go",
-    "make",
-    "gettext"
+    "make"
   ],
   "secrets": {
     "PG14_BIN": {
